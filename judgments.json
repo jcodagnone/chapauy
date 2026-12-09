@@ -2073,6 +2073,17 @@
     },
     {
       "id": 0,
+      "description": "10.13.1-Falta placamatricula o",
+      "article_ids": [
+        "10.13.1"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T10:58:34.651394Z"
+    },
+    {
+      "id": 0,
       "description": "10.13.1FALTA PLACA MAT. O ILEGIBLE",
       "article_ids": [
         "10.13.1"
@@ -2125,6 +2136,17 @@
         10
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "10.13.2-Placa matricula deteri",
+      "article_ids": [
+        "10.13.2"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:00:31.936203Z"
     },
     {
       "id": 0,
@@ -2305,6 +2327,17 @@
     },
     {
       "id": 0,
+      "description": "10.16.1-Falta espejo retroviso",
+      "article_ids": [
+        "10.16.1"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:02:40.823852Z"
+    },
+    {
+      "id": 0,
       "description": "10.16.2 CARECE DE AMBOS ESPEJOS",
       "article_ids": [
         "10.16.2"
@@ -2426,6 +2459,17 @@
     },
     {
       "id": 0,
+      "description": "10.16.2-Carecer de ambos espej",
+      "article_ids": [
+        "10.16.2"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T10:59:32.102615Z"
+    },
+    {
+      "id": 0,
       "description": "10.17 Letreros/adhesivos perjudican la vision",
       "article_ids": [
         "10.17"
@@ -2467,6 +2511,17 @@
         10
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "10.17-Letreros/adhesivos perju",
+      "article_ids": [
+        "10.17"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:00:09.516978Z"
     },
     {
       "id": 0,
@@ -2800,6 +2855,50 @@
     },
     {
       "id": 0,
+      "description": "10.22 Carecer de extintor en condiciones",
+      "article_ids": [
+        "10.22"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:01:19.464898Z"
+    },
+    {
+      "id": 0,
+      "description": "10.22-Carecer de extintor en c",
+      "article_ids": [
+        "10.22"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:02:07.519823Z"
+    },
+    {
+      "id": 0,
+      "description": "10.24 Circular sin maletín de primeros auxilios y seguridad vial",
+      "article_ids": [
+        "10.24"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:01:22.996478Z"
+    },
+    {
+      "id": 0,
+      "description": "10.24-Circular sin maletín de",
+      "article_ids": [
+        "10.24"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:02:22.811206Z"
+    },
+    {
+      "id": 0,
       "description": "10.2ESCAPE LIBRE",
       "article_ids": [
         "10.2"
@@ -2984,6 +3083,28 @@
         10
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "10.8.1 Cubiertas en mal estado o desgastada",
+      "article_ids": [
+        "10.8.1"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:04:00.538591Z"
+    },
+    {
+      "id": 0,
+      "description": "10.8.2-Falta de cubierta auxil",
+      "article_ids": [
+        "10.8.2"
+      ],
+      "article_codes": [
+        10
+      ],
+      "updated_at": "2026-12-09T11:04:54.611356Z"
     },
     {
       "id": 0,
@@ -3218,6 +3339,17 @@
     },
     {
       "id": 0,
+      "description": "12.6-Circular a contramano",
+      "article_ids": [
+        "12.6"
+      ],
+      "article_codes": [
+        12
+      ],
+      "updated_at": "2026-12-09T11:03:57.083667Z"
+    },
+    {
+      "id": 0,
       "description": "12.6CIRCULAR A CONTRAMANO",
       "article_ids": [
         "12.6"
@@ -3237,6 +3369,28 @@
         12
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "12.7 Circulación incorrecta en rotondas",
+      "article_ids": [
+        "12.7"
+      ],
+      "article_codes": [
+        12
+      ],
+      "updated_at": "2026-12-09T11:01:08.873192Z"
+    },
+    {
+      "id": 0,
+      "description": "12.7-Circulación incorrecta en",
+      "article_ids": [
+        "12.7"
+      ],
+      "article_codes": [
+        12
+      ],
+      "updated_at": "2026-12-09T11:02:36.023477Z"
     },
     {
       "id": 0,
@@ -3405,6 +3559,17 @@
     },
     {
       "id": 0,
+      "description": "14.1.3-Adelantar en zona no pe",
+      "article_ids": [
+        "14.1.3"
+      ],
+      "article_codes": [
+        14
+      ],
+      "updated_at": "2026-12-09T11:04:40.827523Z"
+    },
+    {
+      "id": 0,
       "description": "14.5 Adelantar en banquinas",
       "article_ids": [
         "14.5"
@@ -3479,6 +3644,17 @@
         14
       ],
       "updated_at": "2026-03-09T12:57:02.931356Z"
+    },
+    {
+      "id": 0,
+      "description": "14.6-Adelantamiento no pemitid",
+      "article_ids": [
+        "14.6"
+      ],
+      "article_codes": [
+        14
+      ],
+      "updated_at": "2026-12-09T10:59:09.253172Z"
     },
     {
       "id": 0,
@@ -3908,6 +4084,17 @@
         15
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "15.4-No respetar señales lumin",
+      "article_ids": [
+        "15.4"
+      ],
+      "article_codes": [
+        15
+      ],
+      "updated_at": "2026-12-09T11:01:54.474061Z"
     },
     {
       "id": 0,
@@ -4427,6 +4614,17 @@
         16
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "16.1 No ubicarse correctamente y/o no señalizar el giro a la izquierda",
+      "article_ids": [
+        "16.1"
+      ],
+      "article_codes": [
+        16
+      ],
+      "updated_at": "2026-12-09T11:04:59.603451Z"
     },
     {
       "id": 0,
@@ -5851,6 +6049,17 @@
     },
     {
       "id": 0,
+      "description": "18.9.1-Estacionar en Iugar pro",
+      "article_ids": [
+        "18.9.1"
+      ],
+      "article_codes": [
+        18
+      ],
+      "updated_at": "2026-12-09T11:04:46.099789Z"
+    },
+    {
+      "id": 0,
       "description": "18.9.1ESTACIONAR EN LUGAR PROHIBIDO",
       "article_ids": [
         "18.9.1"
@@ -6632,6 +6841,17 @@
     },
     {
       "id": 0,
+      "description": "21.3.1-Conductor o acompañante",
+      "article_ids": [
+        "21.3.1"
+      ],
+      "article_codes": [
+        21
+      ],
+      "updated_at": "2026-12-09T11:00:18.380446Z"
+    },
+    {
+      "id": 0,
       "description": "21.3.1CONDUCTO O ACOMPAÑANTE SIN CASCO",
       "article_ids": [
         "21.3.1"
@@ -6863,6 +7083,28 @@
     },
     {
       "id": 0,
+      "description": "21.8-No usar chaleco, campera o",
+      "article_ids": [
+        "21.8"
+      ],
+      "article_codes": [
+        21
+      ],
+      "updated_at": "2026-12-09T10:58:47.667502Z"
+    },
+    {
+      "id": 0,
+      "description": "21.8-No usar chaleco,campera o",
+      "article_ids": [
+        "21.8"
+      ],
+      "article_codes": [
+        21
+      ],
+      "updated_at": "2026-12-09T11:04:48.663796Z"
+    },
+    {
+      "id": 0,
       "description": "22,2 Circular con carga acondicionada indebidamente",
       "article_ids": [
         "22.2"
@@ -6915,6 +7157,17 @@
         22
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "22.2-Circular con carga acondi",
+      "article_ids": [
+        "22.2"
+      ],
+      "article_codes": [
+        22
+      ],
+      "updated_at": "2026-12-09T11:02:26.889367Z"
     },
     {
       "id": 0,
@@ -7689,6 +7942,17 @@
     },
     {
       "id": 0,
+      "description": "3.1.1-No poseer licencia de co",
+      "article_ids": [
+        "3.1.1"
+      ],
+      "article_codes": [
+        3
+      ],
+      "updated_at": "2026-12-09T10:58:41.597063Z"
+    },
+    {
+      "id": 0,
       "description": "3.1.1. CARECE DE LICENCIA",
       "article_ids": [
         "3.1.1"
@@ -8129,6 +8393,17 @@
     },
     {
       "id": 0,
+      "description": "3.1.2-Conducir con licencia fu",
+      "article_ids": [
+        "3.1.2"
+      ],
+      "article_codes": [
+        3
+      ],
+      "updated_at": "2026-12-09T10:58:53.630823Z"
+    },
+    {
+      "id": 0,
       "description": "3.1.2CONDUCTOR CON LICENCIA VENCIDA",
       "article_ids": [
         "3.1.2"
@@ -8269,6 +8544,17 @@
         4
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "4,1,2 No portar documentación del vehículo o el conductor",
+      "article_ids": [
+        "4.1.2"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T11:03:35.593293Z"
     },
     {
       "id": 0,
@@ -8467,6 +8753,17 @@
         4
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "4,8 Conductor o pasajeros no usan cinturón de seguridad",
+      "article_ids": [
+        "4.8"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T11:04:08.643288Z"
     },
     {
       "id": 0,
@@ -8855,6 +9152,17 @@
     },
     {
       "id": 0,
+      "description": "4.1.1-No exhibir documentación",
+      "article_ids": [
+        "4.1.1"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T11:01:48.938995Z"
+    },
+    {
+      "id": 0,
       "description": "4.1.1. NO EXIBIR DOCUMENTACION",
       "article_ids": [
         "4.1.1"
@@ -9182,6 +9490,17 @@
         4
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "4.1.2-No portar documentación",
+      "article_ids": [
+        "4.1.2"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T10:58:50.19764Z"
     },
     {
       "id": 0,
@@ -9515,6 +9834,17 @@
     },
     {
       "id": 0,
+      "description": "4.2.1-Conducir bajo efectos de",
+      "article_ids": [
+        "4.2.1"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T10:59:23.34286Z"
+    },
+    {
+      "id": 0,
       "description": "4.2.2 Conducir bajo efectos de drogas o rehusarse al examen (articulo 46 de la Iey 18.191)",
       "article_ids": [
         "4.2.2"
@@ -9545,6 +9875,17 @@
         4
       ],
       "updated_at": "2026-03-06T13:57:43.328242Z"
+    },
+    {
+      "id": 0,
+      "description": "4.2.2-Conducir bajo efectos de",
+      "article_ids": [
+        "4.2.2"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T11:04:19.896716Z"
     },
     {
       "id": 0,
@@ -9922,6 +10263,17 @@
     },
     {
       "id": 0,
+      "description": "4.4.1-Conducir con imprudencia",
+      "article_ids": [
+        "4.4.1"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T11:00:24.952851Z"
+    },
+    {
+      "id": 0,
       "description": "4.4.1CONDUCIR CON IMPRUDENCIA",
       "article_ids": [
         "4.4.1"
@@ -10183,6 +10535,17 @@
         4
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "4.4.2-Conducir manipulando tel",
+      "article_ids": [
+        "4.4.2"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T10:59:44.274704Z"
     },
     {
       "id": 0,
@@ -10615,6 +10978,17 @@
     },
     {
       "id": 0,
+      "description": "4.8-Conductor o pasajeros no u",
+      "article_ids": [
+        "4.8"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T10:58:44.982936Z"
+    },
+    {
+      "id": 0,
       "description": "4.9.1 MENO DE 12 AÑOS EN ASIENTO DELANTERO",
       "article_ids": [
         "4.9.1"
@@ -10755,6 +11129,17 @@
         4
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "4.9.1-Menor de 12 años en asie",
+      "article_ids": [
+        "4.9.1"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T11:04:12.095119Z"
     },
     {
       "id": 0,
@@ -10953,6 +11338,17 @@
         4
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "4.9.2-Menor de 12 años sin Sis",
+      "article_ids": [
+        "4.9.2"
+      ],
+      "article_codes": [
+        4
+      ],
+      "updated_at": "2026-12-09T10:59:36.642553Z"
     },
     {
       "id": 0,
@@ -11506,6 +11902,17 @@
     },
     {
       "id": 0,
+      "description": "7.16a-Carecer de Luz delantera",
+      "article_ids": [
+        "7.16a"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:02:16.260347Z"
+    },
+    {
+      "id": 0,
       "description": "7.16b CARECER DE LUZ POSTERIOR",
       "article_ids": [
         "7.16b"
@@ -11561,6 +11968,17 @@
     },
     {
       "id": 0,
+      "description": "7.16b Carecer de luz posterior posición, giro o frenado en motos o antirreglamentaria",
+      "article_ids": [
+        "7.16b"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:01:44.210111Z"
+    },
+    {
+      "id": 0,
       "description": "7.1A CARECER DE LUZ BAJA O NO FUNCIONA",
       "article_ids": [
         "7.1a"
@@ -11613,6 +12031,17 @@
         7
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "7.1a-Carecer de luz baja o no",
+      "article_ids": [
+        "7.1a"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:02:53.001965Z"
     },
     {
       "id": 0,
@@ -11737,6 +12166,17 @@
     },
     {
       "id": 0,
+      "description": "7.22 No poseer baliza (2 balizas en caso de vehículo de más de 1500kg)",
+      "article_ids": [
+        "7.22"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:01:15.14108Z"
+    },
+    {
+      "id": 0,
       "description": "7.22-NO POSEER BALIZA (2 BALIZ",
       "article_ids": [
         "7.22"
@@ -11745,6 +12185,17 @@
         7
       ],
       "updated_at": "2026-04-21T12:55:16.557956Z"
+    },
+    {
+      "id": 0,
+      "description": "7.22-No poseer baliza (2 baliz",
+      "article_ids": [
+        "7.22"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:01:32.120922Z"
     },
     {
       "id": 0,
@@ -11981,6 +12432,17 @@
     },
     {
       "id": 0,
+      "description": "7.3.2 Carecer de luz posición trasera carece o no funciona",
+      "article_ids": [
+        "7.3.2"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:00:01.919726Z"
+    },
+    {
+      "id": 0,
       "description": "7.3.2-CARECER DE IUZ POSICIÓN",
       "article_ids": [
         "7.3.2"
@@ -12000,6 +12462,17 @@
         7
       ],
       "updated_at": "2026-04-21T12:55:28.006647Z"
+    },
+    {
+      "id": 0,
+      "description": "7.3.2-Carecer de luz posición",
+      "article_ids": [
+        "7.3.2"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:01:03.235885Z"
     },
     {
       "id": 0,
@@ -12113,6 +12586,17 @@
     },
     {
       "id": 0,
+      "description": "7.5 Carecer de luz de frenado o no funciona",
+      "article_ids": [
+        "7.5"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:00:53.535793Z"
+    },
+    {
+      "id": 0,
       "description": "7.6 CARECER DE LUZ DE GIRO O NO FUNCIONA",
       "article_ids": [
         "7.6"
@@ -12154,6 +12638,17 @@
         7
       ],
       "updated_at": "2026-04-21T12:52:53.852969Z"
+    },
+    {
+      "id": 0,
+      "description": "7.6-Carecer de luz de giro o n",
+      "article_ids": [
+        "7.6"
+      ],
+      "article_codes": [
+        7
+      ],
+      "updated_at": "2026-12-09T11:03:22.756391Z"
     },
     {
       "id": 0,
@@ -41338,6 +41833,17 @@
         27
       ],
       "updated_at": "2025-12-07T16:44:02.462946Z"
+    },
+    {
+      "id": 0,
+      "description": "Se constata cruce con luz roja",
+      "article_ids": [
+        "15.4"
+      ],
+      "article_codes": [
+        15
+      ],
+      "updated_at": "2026-12-09T10:58:13.302433Z"
     },
     {
       "id": 0,
