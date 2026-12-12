@@ -13,7 +13,7 @@ const (
 	cliUser = "appuser" // we'll create this user in the container
 	// Official golang images set GOTOOLCHAIN=local, so this tag must be
 	// at least the `go` directive in the root go.mod.
-	goImage = "golang:1.26.7-bookworm"
+	goImage = "golang:1.26.10-bookworm"
 )
 
 // Builds the CLI binary
