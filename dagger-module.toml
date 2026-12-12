@@ -1,0 +1,6 @@
+name = "chapauy"
+engineVersion = "v1.0.0-beta.32"
+source = ".dagger"
+
+[runtime]
+source = "go"

@@ -101,6 +101,7 @@ func (c *Chapauy) BuildCliValidate(
 			"--ignore", "build/**",
 			"--ignore", "web/**",
 			"--ignore", ".dagger/internal/**",
+			"--ignore", ".dagger/dagger.gen.go",
 			"-c", "The ChapaUY Authors",
 			"-l", "apache",
 			"-s=only",
