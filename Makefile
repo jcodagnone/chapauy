@@ -97,7 +97,9 @@ update:
 	@echo "Updating all dependencies..."
 	cd web && pnpm up --latest && pnpm up next@latest eslint-config-next@latest vitest@latest @vitest/ui@latest @vitest/browser-playwright@latest @vitest/browser-preview@latest @vitest/browser-webdriverio@latest --save-exact
 	go get -u  && go mod tidy
-	cd .dagger && go get -u ./... && go mod tidy
+	# Skipped until dagger/dagger#15205 is resolved: Dagger's Go SDK pins
+	# otel/log to v0.16.0 via replace, which cycles with otel >= v1.47.0.
+	# cd .dagger && go get -u ./... && go mod tidy
 
 
 #########################
