@@ -24,15 +24,15 @@ steps:
         
         # 1. Refresh Data (Builds & Publishes 'data' image)
         echo "Running Data Refresh..."
-        ./bin/dagger call data-refresh --token=env:GCP_ACCESS_TOKEN
+        ./bin/dagger call data-refresh --token=env://GCP_ACCESS_TOKEN
 
         # 2. Build Web+Data
         echo "Building Web+Data..."
-        ./bin/dagger call build-web-data --token=env:GCP_ACCESS_TOKEN
+        ./bin/dagger call build-web-data --token=env://GCP_ACCESS_TOKEN
 
         # 3. Deploy Service
         echo "Deploying Cloud Run Service..."
-        ./bin/dagger call deploy --token=env:GCP_ACCESS_TOKEN
+        ./bin/dagger call deploy --token=env://GCP_ACCESS_TOKEN
 
     env:
       - 'PROJECT_ID=$PROJECT_ID'

@@ -24,7 +24,7 @@ steps:
         
         # 1. Deploy Service
         echo "Deploying Cloud Run Service..."
-        ./bin/dagger call deploy --token=env:GCP_ACCESS_TOKEN
+        ./bin/dagger call deploy --token=env://GCP_ACCESS_TOKEN
     env:
       - 'PROJECT_ID=$PROJECT_ID'
       - 'DAGGER_NO_NAG=1'
