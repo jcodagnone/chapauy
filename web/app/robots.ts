@@ -8,11 +8,31 @@ import { BASE_URL } from '@/lib/config'
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-      disallow: '/api/',
-    },
+    rules: [
+      {
+        userAgent: 'meta-webindexer',
+        disallow: '/',
+      },
+      {
+        userAgent: 'meta-externalagent',
+        disallow: '/',
+      },
+      {
+        userAgent: 'facebookexternalhit',
+        allow: '/',
+        disallow: '/api/',
+      },
+      {
+        userAgent: 'WhatsApp',
+        allow: '/',
+        disallow: '/api/',
+      },
+      {
+        userAgent: '*',
+        allow: '/',
+        disallow: ['/api/', '/documents', '/offenses?'],
+      },
+    ],
     sitemap: `${BASE_URL}/sitemap.xml`,
   }
 }
