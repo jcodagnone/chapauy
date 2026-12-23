@@ -7,11 +7,11 @@ import { NextRequest, NextResponse } from "next/server"
 import { getAppVersion } from "./version"
 
 export const CACHE_HEADERS = {
-    "Cache-Control": "public, s-maxage=300, stale-while-revalidate=86400",
+    "Cache-Control": "public, max-age=300, s-maxage=43200, stale-while-revalidate=86400",
 }
 
 export const SUGGEST_CACHE_HEADERS = {
-    "Cache-Control": "public, s-maxage=600, stale-while-revalidate=86400",
+    "Cache-Control": "public, max-age=600, s-maxage=43200, stale-while-revalidate=86400",
 }
 
 export interface ETagResult {
