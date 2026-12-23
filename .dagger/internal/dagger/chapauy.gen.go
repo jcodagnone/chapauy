@@ -11,14 +11,14 @@ type Chapauy = core.Chapauy
 // ChapauyBuildAndPublishOpts contains options for Chapauy.BuildAndPublish
 type ChapauyBuildAndPublishOpts = core.ChapauyBuildAndPublishOpts
 
-// ChapauyBuildCliOpts contains options for Chapauy.BuildCli
-type ChapauyBuildCliOpts = core.ChapauyBuildCliOpts
+// ChapauyBuildCLIOpts contains options for Chapauy.BuildCLI
+type ChapauyBuildCLIOpts = core.ChapauyBuildCLIOpts
 
-// ChapauyBuildCliBaseOpts contains options for Chapauy.BuildCliBase
-type ChapauyBuildCliBaseOpts = core.ChapauyBuildCliBaseOpts
+// ChapauyBuildCLIBaseOpts contains options for Chapauy.BuildCLIBase
+type ChapauyBuildCLIBaseOpts = core.ChapauyBuildCLIBaseOpts
 
-// ChapauyBuildCliValidateOpts contains options for Chapauy.BuildCliValidate
-type ChapauyBuildCliValidateOpts = core.ChapauyBuildCliValidateOpts
+// ChapauyBuildCLIValidateOpts contains options for Chapauy.BuildCLIValidate
+type ChapauyBuildCLIValidateOpts = core.ChapauyBuildCLIValidateOpts
 
 // ChapauyBuildFrontendOpts contains options for Chapauy.BuildFrontend
 type ChapauyBuildFrontendOpts = core.ChapauyBuildFrontendOpts

@@ -3,6 +3,7 @@ module dagger/chapauy
 go 1.26.1
 
 require (
+	cloud.google.com/go/apikeys v1.11.0
 	cloud.google.com/go/artifactregistry v1.29.0
 	cloud.google.com/go/cloudbuild v1.39.0
 	cloud.google.com/go/developerconnect v1.5.0
@@ -13,6 +14,7 @@ require (
 	cloud.google.com/go/serviceusage v1.17.0
 	github.com/Khan/genqlient v0.8.1
 	github.com/dagger/otel-go v1.47.1-0.20261124213443-e79f0e10530f
+	github.com/dagger/querybuilder v0.0.0-20260402040506-574a5e81cb59
 	github.com/spf13/cobra v1.10.2
 	github.com/vektah/gqlparser/v2 v2.5.67
 	go.opentelemetry.io/otel v1.48.0
@@ -25,24 +27,13 @@ require (
 )
 
 require (
-	github.com/99designs/gqlgen v0.17.98 // indirect
-	go.opentelemetry.io/otel/log v1.48.0 // indirect
-	go.opentelemetry.io/otel/metric v1.48.0 // indirect
-	go.opentelemetry.io/otel/sdk/log v1.48.0 // indirect
-	go.opentelemetry.io/otel/sdk/metric v1.48.0 // indirect
-	go.opentelemetry.io/proto/otlp v1.12.0 // indirect
-	golang.org/x/sync v0.25.0 // indirect
-)
-
-require (
 	cloud.google.com/go v0.123.0 // indirect
-	cloud.google.com/go/apikeys v1.11.0
 	cloud.google.com/go/auth v0.24.8 // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.3.1 // indirect
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
 	cloud.google.com/go/longrunning v1.6.0 // indirect
+	github.com/99designs/gqlgen v0.17.98 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/dagger/querybuilder v0.0.0-20260402040506-574a5e81cb59
 	github.com/felixge/httpsnoop v1.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
@@ -57,8 +48,14 @@ require (
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.73.0 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.48.0 // indirect
+	go.opentelemetry.io/otel/log v1.48.0 // indirect
+	go.opentelemetry.io/otel/metric v1.48.0 // indirect
+	go.opentelemetry.io/otel/sdk/log v1.48.0 // indirect
+	go.opentelemetry.io/otel/sdk/metric v1.48.0 // indirect
+	go.opentelemetry.io/proto/otlp v1.12.0 // indirect
 	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.16.0 // indirect

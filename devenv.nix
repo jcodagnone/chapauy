@@ -32,7 +32,7 @@ let
     '';
   });
 
-  # Published by github:dagger/nix. dagger.json selects the engine the CLI runs.
+  # Published by github:dagger/nix. dagger-module.toml selects the engine the CLI runs.
   dagger = inputs.dagger.packages.${pkgs.stdenv.hostPlatform.system}.dagger;
 in
 {

@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1790785599,
-        "narHash": "sha256-QU/BReRMn7ntSjNQ2IwvGJ2qPHwmTLxRKYAuDzGVlnk=",
+        "lastModified": 1797882723,
+        "narHash": "sha256-jKhFVj2LqC5sJlpr9w8Qi8FvHyNrP9HojT7OCUpuCpw=",
         "owner": "dagger",
         "repo": "nix",
-        "rev": "21ee7262e0ccfffba6bd43c9044fb4c5c8db2d91",
+        "rev": "1e370d36e87ed809b07aa5018643a84ddec8f302",
         "type": "github"
       },
       "original": {

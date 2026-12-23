@@ -14,7 +14,7 @@ steps:
       - '-c'
       - |
         set -e
-        curl -L https://dl.dagger.io/dagger/install.sh | DAGGER_VERSION=1.0.0-beta.32 sh
+        curl -L https://dl.dagger.io/dagger/install.sh | DAGGER_VERSION=1.0.0 sh
         export GCP_ACCESS_TOKEN=$(cat token)
 
         # 1. Build CLI and Web

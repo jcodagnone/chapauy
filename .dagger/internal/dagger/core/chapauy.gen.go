@@ -11,6 +11,10 @@ import (
 
 type Chapauy struct { // chapauy (../../../../:0:0)
 	query *querybuilder.Selection
+	// refetchID is set when this object is built through a field marked
+	// @reevaluate: it fetches its ID on every use, so each use evaluates that
+	// field again.
+	refetchID bool
 
 	buildAndPublish         *Void
 	buildWebData            *Void
@@ -24,14 +28,23 @@ type Chapauy struct { // chapauy (../../../../:0:0)
 func (r *Chapauy) WithGraphQLQuery(q *querybuilder.Selection) *Chapauy {
 	return &Chapauy{
 		query: q,
+		// The query's origin is unknown: it may go through a field that
+		// must be reevaluated.
+		refetchID: true,
 	}
+}
+
+// withLoadedID is the Chapauy that q, a query of the node whose
+// ID is id, selects, knowing that ID (Loaded).
+func (r *Chapauy) withLoadedID(q *querybuilder.Selection, id ID) *Chapauy {
+	return &Chapauy{query: q, id: &id}
 }
 
 // ChapauyBuildAndPublishOpts contains options for Chapauy.BuildAndPublish
 type ChapauyBuildAndPublishOpts struct {
 	Src *Directory
 
-	GitSha string
+	GitSHA string
 
 	BaseURL string
 }
@@ -49,8 +62,8 @@ func (r *Chapauy) BuildAndPublish(ctx context.Context, token *Secret, opts ...Ch
 			q = q.Arg("src", opts[i].Src)
 		}
 		// `gitSha` optional argument
-		if !querybuilder.IsZeroValue(opts[i].GitSha) {
-			q = q.Arg("gitSha", opts[i].GitSha)
+		if !querybuilder.IsZeroValue(opts[i].GitSHA) {
+			q = q.Arg("gitSha", opts[i].GitSHA)
 		}
 		// `baseUrl` optional argument
 		if !querybuilder.IsZeroValue(opts[i].BaseURL) {
@@ -62,13 +75,13 @@ func (r *Chapauy) BuildAndPublish(ctx context.Context, token *Secret, opts ...Ch
 	return q.Execute(ctx)
 }
 
-// ChapauyBuildCliOpts contains options for Chapauy.BuildCli
-type ChapauyBuildCliOpts struct {
+// ChapauyBuildCLIOpts contains options for Chapauy.BuildCLI
+type ChapauyBuildCLIOpts struct {
 	Src *Directory
 }
 
 // Returns a container with the CLI built standalone
-func (r *Chapauy) BuildCli(opts ...ChapauyBuildCliOpts) *Container {
+func (r *Chapauy) BuildCLI(opts ...ChapauyBuildCLIOpts) *Container {
 	q := r.query.Select("buildCli")
 	for i := len(opts) - 1; i >= 0; i-- {
 		// `src` optional argument
@@ -78,17 +91,18 @@ func (r *Chapauy) BuildCli(opts ...ChapauyBuildCliOpts) *Container {
 	}
 
 	return &Container{
-		query: q,
+		query:     q,
+		refetchID: r.refetchID,
 	}
 }
 
-// ChapauyBuildCliBaseOpts contains options for Chapauy.BuildCliBase
-type ChapauyBuildCliBaseOpts struct {
+// ChapauyBuildCLIBaseOpts contains options for Chapauy.BuildCLIBase
+type ChapauyBuildCLIBaseOpts struct {
 	Src *Directory
 }
 
 // Builds the CLI binary
-func (r *Chapauy) BuildCliBase(opts ...ChapauyBuildCliBaseOpts) *Container {
+func (r *Chapauy) BuildCLIBase(opts ...ChapauyBuildCLIBaseOpts) *Container {
 	q := r.query.Select("buildCliBase")
 	for i := len(opts) - 1; i >= 0; i-- {
 		// `src` optional argument
@@ -98,17 +112,18 @@ func (r *Chapauy) BuildCliBase(opts ...ChapauyBuildCliBaseOpts) *Container {
 	}
 
 	return &Container{
-		query: q,
+		query:     q,
+		refetchID: r.refetchID,
 	}
 }
 
-// ChapauyBuildCliValidateOpts contains options for Chapauy.BuildCliValidate
-type ChapauyBuildCliValidateOpts struct {
+// ChapauyBuildCLIValidateOpts contains options for Chapauy.BuildCLIValidate
+type ChapauyBuildCLIValidateOpts struct {
 	Src *Directory
 }
 
 // Runs validation on CLI code
-func (r *Chapauy) BuildCliValidate(opts ...ChapauyBuildCliValidateOpts) *Container {
+func (r *Chapauy) BuildCLIValidate(opts ...ChapauyBuildCLIValidateOpts) *Container {
 	q := r.query.Select("buildCliValidate")
 	for i := len(opts) - 1; i >= 0; i-- {
 		// `src` optional argument
@@ -118,7 +133,8 @@ func (r *Chapauy) BuildCliValidate(opts ...ChapauyBuildCliValidateOpts) *Contain
 	}
 
 	return &Container{
-		query: q,
+		query:     q,
+		refetchID: r.refetchID,
 	}
 }
 
@@ -126,7 +142,7 @@ func (r *Chapauy) BuildCliValidate(opts ...ChapauyBuildCliValidateOpts) *Contain
 type ChapauyBuildFrontendOpts struct {
 	Src *Directory
 
-	GitSha string
+	GitSHA string
 
 	BaseURL string
 }
@@ -140,8 +156,8 @@ func (r *Chapauy) BuildFrontend(opts ...ChapauyBuildFrontendOpts) *Container {
 			q = q.Arg("src", opts[i].Src)
 		}
 		// `gitSha` optional argument
-		if !querybuilder.IsZeroValue(opts[i].GitSha) {
-			q = q.Arg("gitSha", opts[i].GitSha)
+		if !querybuilder.IsZeroValue(opts[i].GitSHA) {
+			q = q.Arg("gitSha", opts[i].GitSHA)
 		}
 		// `baseUrl` optional argument
 		if !querybuilder.IsZeroValue(opts[i].BaseURL) {
@@ -150,7 +166,8 @@ func (r *Chapauy) BuildFrontend(opts ...ChapauyBuildFrontendOpts) *Container {
 	}
 
 	return &Container{
-		query: q,
+		query:     q,
+		refetchID: r.refetchID,
 	}
 }
 
@@ -192,7 +209,8 @@ func (r *Chapauy) DataBootstrap(opts ...ChapauyDataBootstrapOpts) *Container {
 	}
 
 	return &Container{
-		query: q,
+		query:     q,
+		refetchID: r.refetchID,
 	}
 }
 
@@ -296,7 +314,13 @@ func (r *Chapauy) ID(ctx context.Context) (ID, error) {
 	var response ID
 
 	q = q.Bind(&response)
-	return response, q.Execute(ctx)
+	if r.refetchID {
+		return response, q.Execute(ctx)
+	}
+	return memoizedID(ctx, r.query, func() (ID, error) {
+		err := q.Execute(ctx)
+		return response, err
+	})
 }
 
 // XXX_GraphQLType is an internal function. It returns the native GraphQL type name
@@ -372,6 +396,7 @@ func (r *Query) Chapauy() *Chapauy { // chapauy (../../../../:0:0)
 	q := r.query.Select("chapauy")
 
 	return &Chapauy{
-		query: q,
+		query:     q,
+		refetchID: r.refetchID,
 	}
 }

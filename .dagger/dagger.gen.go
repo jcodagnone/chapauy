@@ -419,8 +419,8 @@ func invoke(ctx context.Context, parentJSON []byte, parentName string, fnName st
 						dag.Function("BuildCli",
 							dag.TypeDef().WithObject("Container")).
 							WithDescription("Returns a container with the CLI built standalone").
-							WithSourceMap(dag.SourceMap("build-cli.go", 112, 1)).
-							WithArg("src", dag.TypeDef().WithObject("Directory").WithOptional(true), dagger.FunctionWithArgOpts{SourceMap: dag.SourceMap("build-cli.go", 116, 2), DefaultPath: "/", Ignore: []string{"web", "db"}})).
+							WithSourceMap(dag.SourceMap("build-cli.go", 113, 1)).
+							WithArg("src", dag.TypeDef().WithObject("Directory").WithOptional(true), dagger.FunctionWithArgOpts{SourceMap: dag.SourceMap("build-cli.go", 117, 2), DefaultPath: "/", Ignore: []string{"web", "db"}})).
 					WithFunction(
 						dag.Function("BuildCliBase",
 							dag.TypeDef().WithObject("Container")).
