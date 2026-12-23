@@ -82,6 +82,8 @@ export function FacetFilter({
     <div id={`facet-${dimension}`} className="border-border mb-4 border-b pb-4">
       <Link
         href={getRemoveUrl()}
+        prefetch={false}
+        rel="nofollow"
         className="text-foreground hover:text-destructive mb-3 flex w-full items-center justify-between text-sm font-medium transition-colors"
         title="Eliminar dimensión"
         data-no-close="true"

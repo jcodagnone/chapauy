@@ -69,7 +69,13 @@ export function FacetItem({
 
   if (href) {
     return (
-      <Link href={href} className={className} title={title}>
+      <Link
+        href={href}
+        prefetch={false}
+        rel="nofollow"
+        className={className}
+        title={title}
+      >
         {content}
       </Link>
     )

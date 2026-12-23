@@ -17,6 +17,7 @@ export function FilterableItem({ children, href, title }: FilterableItemProps) {
       href={href}
       title={title}
       prefetch={false}
+      rel="nofollow"
       className="hover:text-foreground inline-flex cursor-pointer items-center gap-1 transition-colors hover:underline"
     >
       {children}

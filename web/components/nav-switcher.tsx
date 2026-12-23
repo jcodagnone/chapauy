@@ -49,6 +49,8 @@ export function NavSwitcher() {
     <div className="bg-muted mb-4 grid grid-cols-2 gap-1 rounded-lg p-1">
       <Link
         href={`/offenses${queryString}`}
+        prefetch={false}
+        rel={queryString ? "nofollow" : undefined}
         className={cn(
           "flex items-center justify-center rounded-md px-1 py-1.5 text-sm font-medium transition-all",
           !isDocuments
@@ -60,6 +62,8 @@ export function NavSwitcher() {
       </Link>
       <Link
         href={`/documents${queryString}`}
+        prefetch={false}
+        rel="nofollow"
         className={cn(
           "flex items-center justify-center rounded-md px-1 py-1.5 text-sm font-medium transition-all",
           isDocuments

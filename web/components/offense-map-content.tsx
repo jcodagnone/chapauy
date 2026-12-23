@@ -212,6 +212,8 @@ function LocationMarker({
         <div className={`text-sm ${isDarkMode ? "text-gray-200" : ""}`}>
           <Link
             href={createLocationHref()}
+            prefetch={false}
+            rel="nofollow"
             className={`mb-2 block cursor-pointer text-base font-medium hover:underline ${isDarkMode ? "text-blue-400" : "text-blue-600"}`}
             title="Filtrar por esta ubicación"
           >

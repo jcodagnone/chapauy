@@ -93,6 +93,7 @@ export function SidebarItem({
       <Link
         href={getAddFacetUrl()}
         prefetch={false}
+        rel="nofollow"
         onClick={handleAddClick}
         data-no-close="true"
         className="text-muted-foreground hover:text-foreground flex w-full items-center justify-between transition-colors"

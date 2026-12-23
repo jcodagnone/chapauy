@@ -314,6 +314,7 @@ export function SearchInterface({
                     <Link
                       href={getViewUrl("list")}
                       prefetch={false}
+                      rel="nofollow"
                       onClick={(e) => handleLinkClick(e, getViewUrl("list"))}
                       className={`flex items-center gap-1.5 rounded px-3 py-1.5 text-sm transition-colors ${viewMode === "list"
                         ? "bg-background text-foreground shadow-sm"
@@ -327,6 +328,7 @@ export function SearchInterface({
                     <Link
                       href={getViewUrl("freq")}
                       prefetch={false}
+                      rel="nofollow"
                       onClick={(e) => handleLinkClick(e, getViewUrl("freq"))}
                       className={`flex items-center gap-1.5 rounded px-3 py-1.5 text-sm transition-colors ${viewMode === "freq"
                         ? "bg-background text-foreground shadow-sm"
@@ -340,6 +342,7 @@ export function SearchInterface({
                     <Link
                       href={getViewUrl("charts")}
                       prefetch={false}
+                      rel="nofollow"
                       onClick={(e) => handleLinkClick(e, getViewUrl("charts"))}
                       className={`flex items-center gap-1.5 rounded px-3 py-1.5 text-sm transition-colors ${viewMode === "charts"
                         ? "bg-background text-foreground shadow-sm"
@@ -353,6 +356,7 @@ export function SearchInterface({
                     <Link
                       href={getViewUrl("map")}
                       prefetch={false}
+                      rel="nofollow"
                       onClick={(e) => handleLinkClick(e, getViewUrl("map"))}
                       className={`flex items-center gap-1.5 rounded px-3 py-1.5 text-sm transition-colors ${viewMode === "map"
                         ? "bg-background text-foreground shadow-sm"
@@ -420,6 +424,7 @@ export function SearchInterface({
                           <Link
                             href={removeUrl}
                             prefetch={false}
+                            rel="nofollow"
                             className="hover:bg-primary/20 ml-0.5 flex-shrink-0 rounded-full transition-colors"
                             aria-label={`Eliminar filtro ${displayText}`}
                           >
@@ -454,6 +459,7 @@ export function SearchInterface({
                       return p.toString()
                     })()}`}
                     prefetch={false}
+                    rel="nofollow"
                     className="text-muted-foreground hover:text-foreground text-xs underline transition-colors"
                   >
                     Limpiar todos

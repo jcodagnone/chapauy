@@ -71,6 +71,7 @@ export function DocumentCard({ document, params }: DocumentCardProps) {
                 className="hover:underline"
                 title="Ver infracciones de este documento"
                 prefetch={false}
+                rel="nofollow"
               >
                 {document.doc_id}
               </Link>
@@ -133,6 +134,7 @@ export function DocumentCard({ document, params }: DocumentCardProps) {
               className="text-primary hover:text-primary/80 inline-flex items-center gap-1 hover:underline"
               title="Ver infracciones de este documento"
               prefetch={false}
+              rel="nofollow"
             >
               Ver Infracciones
             </Link>

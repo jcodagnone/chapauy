@@ -133,6 +133,7 @@ export function OffenseCard({
                 className="bg-muted text-muted-foreground hover:bg-muted/80 print:hover:bg-muted flex-shrink-0 cursor-pointer rounded px-1.5 py-0.5 font-mono text-[10px] transition-colors print:cursor-default"
                 title="Filtrar por esta base de datos"
                 prefetch={false}
+                rel="nofollow"
               >
                 {repoName}
               </Link>
